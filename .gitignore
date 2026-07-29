@@ -1,0 +1,71 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# =========================
+# Python Build
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# SQLite Database
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Data
+# =========================
+
+# Ignore all raw data
+data/raw/
+
+# Ignore processed data generated locally
+data/processed/
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# =========================
+# Reports (generated)
+# =========================
+reports/generated/
+
+# =========================
+# Streamlit cache
+# =========================
+.streamlit/
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.bak
